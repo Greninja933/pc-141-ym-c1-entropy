@@ -1,0 +1,17 @@
+Tilted spin checks: 9500 closed rational intervals on [0,19]
+Local geometry cases and largest codegree: 512 2
+Return bounds: {4: 1, 6: 29, 8: 369, 10: 7908, 12: 182289, 14: 4239736, 16: 102864929}
+Any entry at length 16: 104962792
+Wilson cap .720
+  mass, moment, spatial slacks: 0.000240691 0.000326979 0.060705164
+  A, B, H, lower G: 0.052324370 0.579380900 3.795137471 1.452206592
+  certified arithmetic: C <= 780, D <= 70000000000
+Wilson cap .721
+  mass, moment, spatial slacks: 0.000231258 0.000418047 0.060207595
+  A, B, H, lower G: 0.053786355 0.608622089 4.119228121 1.119270593
+  certified arithmetic: C <= 1900, D <= 130000000000
+Wilson cap .722
+  mass, moment, spatial slacks: 0.000143783 0.000151184 0.059679139
+  A, B, H, lower G: 0.055145386 0.636584565 4.449966342 0.780354864
+  certified arithmetic: C <= 13000, D <= 700000000000
+All finite comparisons passed. The analytic proof requires review.
